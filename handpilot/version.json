@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.1",
-    "file":  "handpilot-0.4.1.zip",
-    "sha256":  "48a25a635beb8ef1e2046bc040d6084dc8aee3cb485daa7eb0e5cf53258e64a3",
-    "size":  110703,
+    "version":  "0.5.0",
+    "file":  "handpilot-0.5.0.zip",
+    "sha256":  "38ed3cb27ec408ebb6400d66d642d125ef9dd20b3e18fb1acdec9fc26e6d4b10",
+    "size":  115229,
     "files":  26,
-    "date":  "2026-11-10",
-    "notes":  "작업 표시줄에 이름 없는 \u0027tk\u0027로 뜨던 표시창 수정, 관리 창·설치 창 아이콘"
+    "date":  "2026-12-09",
+    "notes":  "여러 모니터 지원: 한 번에 모니터 하나를 보고, 다른 모니터의 창을 부르거나 요청하면 그 모니터로 전환"
 }
